@@ -84,9 +84,20 @@ simplified, translated version of the real schema; constraints marked `[sample]`
 
 # Part B · What all my agents share
 
-🚧 **In preparation.** The teacher is one of several agents on the same base: versioned instructions, one
-contract per capability, sessions, a backlog, decisions and error rules. The tables are already in
-[`sql/01_shared_by_all_agents.sql`](sql/01_shared_by_all_agents.sql).
+The teacher is one of several agents on the same base. [**Agent data architecture**](agent-data-architecture.md)
+explains it in one page: the layers, the main tables, one session from start to finish, what controls the
+agents and what does not work well yet.
+
+That document uses the table names of the real database. The SQL here uses simpler ones:
+
+| Real database | [SQL in this repository](sql/01_shared_by_all_agents.sql) |
+|---|---|
+| `agent_instructions` | `instruction_versions` |
+| `capability_versions` | `capability_contracts` |
+| `agent_runs` | `sessions` |
+| `agent_errors` | `error_rules` |
+| `work_items`, `decisions` | Same names |
+| `nucleo`, `review_queue`, `evals`, `knowledge_items` | Not included |
 
 ---
 
