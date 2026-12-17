@@ -11,6 +11,9 @@ around it: what the agent stores, when it must ask me, and how one week feeds th
 > **Status: 🚧 in use, loop not closed yet.** From market signal to practical case, it works. From exam to
 > the next plan, it is designed and tested here with sample data, but not in production.
 
+**How it is organised:** what all agents share is in the root; each agent has its own folder in
+[`agents/`](agents). The teacher is the first one.
+
 # Part A · The teacher agent
 
 ## The problem
@@ -20,7 +23,7 @@ wrong. **Teaching needs memory, and memory is a data problem.**
 
 ## The cycle
 
-![The learning cycle in seven steps: market signals, weekly plan, my approval, practical case, oral exam, reinforcement and next plan. Steps 1 to 4 work today, step 5 works in part, steps 6 and 7 are designed only.](docs/cycle.svg)
+![The learning cycle in seven steps: market signals, weekly plan, my approval, practical case, oral exam, reinforcement and next plan. Steps 1 to 4 work today, step 5 works in part, steps 6 and 7 are designed only.](agents/teacher/cycle.svg)
 
 ## What is stored at each step, and what for
 
@@ -47,7 +50,7 @@ Checked against the production database on 17 December 2026.
 | Practical cases | ✅ Works | Two public cases, still growing: [lakehouse](https://github.com/alejandrocaldentey/fabric-lakehouse-food-prices) and [open table formats](https://github.com/alejandrocaldentey/dbt-iceberg-multi-engine) |
 | Errors turned into rules | 🟡 Just started | 1 rule: too early to say that it prevents repeats |
 | Oral exam | 🟡 In part | 1 exam recorded, as free text. **No table stores the result of each question** |
-| Reinforcement and next plan | ⚪ Designed only | [`sql/next/exam_results.sql`](sql/next/exam_results.sql), tested with sample data |
+| Reinforcement and next plan | ⚪ Designed only | [`04_next_exam_results.sql`](agents/teacher/sql/04_next_exam_results.sql), tested with sample data |
 
 **What this does not prove yet:** that I learn more with it. It has one learner, and without a result
 per question there is nothing to measure.
@@ -63,8 +66,8 @@ per question there is nothing to measure.
 
 | ADR | Decision | Status |
 |---|---|---|
-| [0001](docs/adr/0001-memory-in-postgres.md) | The teacher's memory lives in Postgres, not in the chat | Proposed |
-| [0002](docs/adr/0002-the-learner-approves-the-plan.md) | The agent proposes the plan and the learner approves it | Proposed |
+| [0001](agents/teacher/adr/0001-memory-in-postgres.md) | The teacher's memory lives in Postgres, not in the chat | Proposed |
+| [0002](agents/teacher/adr/0002-the-learner-approves-the-plan.md) | The agent proposes the plan and the learner approves it | Proposed |
 
 ## Try it (2 minutes)
 
@@ -72,11 +75,12 @@ You need `psql` and an empty Postgres database (tested on version 16). It create
 
 ```bash
 export DATABASE_URL=postgresql://user@localhost:5432/empty_db
-psql "$DATABASE_URL" -f sql/01_shared_by_all_agents.sql  # sessions, backlog, decisions, rules
-psql "$DATABASE_URL" -f sql/02_teacher_agent.sql         # market signals and weekly plans
-psql "$DATABASE_URL" -f sql/03_sample_data.sql           # invented data
-psql "$DATABASE_URL" -f sql/04_walkthrough.sql           # one week of the cycle, step by step
-psql "$DATABASE_URL" -f sql/next/exam_results.sql        # designed part: from exam to next plan
+psql "$DATABASE_URL" -f sql/shared_by_all_agents.sql                  # sessions, backlog, decisions, rules
+cd agents/teacher/sql
+psql "$DATABASE_URL" -f 01_tables.sql                                 # market signals and weekly plans
+psql "$DATABASE_URL" -f 02_sample_data.sql                            # invented data
+psql "$DATABASE_URL" -f 03_walkthrough.sql                            # one week of the cycle, step by step
+psql "$DATABASE_URL" -f 04_next_exam_results.sql                      # designed part: from exam to next plan
 ```
 
 [`tests/run.sh`](tests/run.sh) runs everything plus the checks on another empty database. This is a
@@ -90,7 +94,7 @@ agents and what does not work well yet.
 
 That document uses the table names of the real database. The SQL here uses simpler ones:
 
-| Real database | [SQL in this repository](sql/01_shared_by_all_agents.sql) |
+| Real database | [SQL in this repository](sql/shared_by_all_agents.sql) |
 |---|---|
 | `agent_instructions` | `instruction_versions` |
 | `capability_versions` | `capability_contracts` |

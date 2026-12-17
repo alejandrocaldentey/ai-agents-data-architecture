@@ -1,7 +1,7 @@
 -- DESIGNED, NOT IN PRODUCTION. This is the next step of the architecture.
 -- Today an exam leaves one line of free text. With these two tables and one view,
 -- each answer becomes data and the weak topics feed the following plan.
--- Run it after 01 to 04.
+-- Run it after the shared tables and 01 to 03.
 set search_path to agents;
 
 create table exams (

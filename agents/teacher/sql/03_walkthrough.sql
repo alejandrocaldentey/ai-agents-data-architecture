@@ -1,4 +1,4 @@
--- One week of the cycle in seven steps. Run it after 01, 02 and 03.
+-- One week of the cycle in seven steps. Run it after the shared tables, 01 and 02.
 set search_path to agents;
 
 \echo '1. Start: read who I am, my contract and my active error rules'

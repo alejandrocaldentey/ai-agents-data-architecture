@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 run() { psql ${DATABASE_URL:+"$DATABASE_URL"} -X -v ON_ERROR_STOP=1 "$@"; }
 
-for f in sql/01_shared_by_all_agents.sql sql/02_teacher_agent.sql sql/03_sample_data.sql sql/04_walkthrough.sql sql/next/exam_results.sql tests/checks.sql; do
+for f in sql/shared_by_all_agents.sql agents/teacher/sql/*.sql tests/checks.sql; do
   echo "== $f"; run -q -f "$f"
 done
 

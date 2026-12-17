@@ -1,4 +1,4 @@
--- Assertions on the rules the architecture depends on. Run after 01 to 04 and next/.
+-- Assertions on the rules the architecture depends on. Run after the shared tables and the four teacher files.
 set search_path to agents;
 
 do $$
