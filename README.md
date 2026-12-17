@@ -20,26 +20,7 @@ wrong. **Teaching needs memory, and memory is a data problem.**
 
 ## The cycle
 
-```mermaid
-flowchart LR
-    S[("1 · Market<br/>signals")] --> P["2 · Weekly<br/>plan"]
-    P --> A{"3 · My<br/>approval"}
-    A -- "yes" --> C["4 · Practical<br/>case"]
-    A -- "change it" --> P
-    C --> E["5 · Oral<br/>exam"]
-    E -.-> R["6 · Reinforce<br/>weak topics"]
-    R -.-> N["7 · Next<br/>plan"]
-    N -. "a new week starts" .-> A
-
-    classDef works fill:#e6f4ea,stroke:#188038,color:#111
-    classDef partial fill:#fef7e0,stroke:#b06000,color:#111
-    classDef designed fill:#f1f3f4,stroke:#5f6368,color:#111,stroke-dasharray:5 4
-    class S,P,A,C works
-    class E partial
-    class R,N designed
-```
-
-Green works today, amber works in part and dashed grey is designed only.
+![The learning cycle in seven steps: market signals, weekly plan, my approval, practical case, oral exam, reinforcement and next plan. Steps 1 to 4 work today, step 5 works in part, steps 6 and 7 are designed only.](docs/cycle.svg)
 
 ## What is stored at each step, and what for
 

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 316" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Learning cycle in seven steps. Steps 1 to 4 work today, step 5 works in part, steps 6 and 7 are designed only.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3c4043"/></marker></defs>
+<rect width="870" height="316" rx="10" fill="#ffffff"/>
+<path d="M190 100H238" fill="none" stroke="#3c4043" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M410 100H458" fill="none" stroke="#3c4043" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M630 100H678" fill="none" stroke="#3c4043" stroke-width="1.8"  marker-end="url(#a)"/>
+<text x="654" y="91" font-size="14" fill="#3c4043" text-anchor="middle">yes</text>
+<path d="M545 62V34H325V60" fill="none" stroke="#3c4043" stroke-width="1.8"  marker-end="url(#a)"/>
+<text x="435" y="26" font-size="14" fill="#3c4043" text-anchor="middle">change it</text>
+<path d="M765 138V214" fill="none" stroke="#3c4043" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M680 254H632" fill="none" stroke="#3c4043" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<path d="M460 254H412" fill="none" stroke="#3c4043" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<path d="M325 216V140" fill="none" stroke="#3c4043" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="337" y="182" font-size="14" fill="#3c4043" text-anchor="start">a new week starts</text>
+<rect x="20" y="62" width="170" height="76" rx="8" fill="#e6f4ea" stroke="#188038" stroke-width="1.8" />
+<text x="105.0" y="95" font-size="17" font-weight="600" fill="#111" text-anchor="middle">1 · Market signals</text><text x="105.0" y="118" font-size="14" fill="#3c4043" text-anchor="middle">what jobs ask for</text>
+<rect x="240" y="62" width="170" height="76" rx="8" fill="#e6f4ea" stroke="#188038" stroke-width="1.8" />
+<text x="325.0" y="95" font-size="17" font-weight="600" fill="#111" text-anchor="middle">2 · Weekly plan</text><text x="325.0" y="118" font-size="14" fill="#3c4043" text-anchor="middle">the agent proposes</text>
+<rect x="460" y="62" width="170" height="76" rx="8" fill="#e6f4ea" stroke="#188038" stroke-width="1.8" />
+<text x="545.0" y="95" font-size="17" font-weight="600" fill="#111" text-anchor="middle">3 · My approval</text><text x="545.0" y="118" font-size="14" fill="#3c4043" text-anchor="middle">I decide</text>
+<rect x="680" y="62" width="170" height="76" rx="8" fill="#e6f4ea" stroke="#188038" stroke-width="1.8" />
+<text x="765.0" y="95" font-size="17" font-weight="600" fill="#111" text-anchor="middle">4 · Practical case</text><text x="765.0" y="118" font-size="14" fill="#3c4043" text-anchor="middle">build it for real</text>
+<rect x="680" y="216" width="170" height="76" rx="8" fill="#fef7e0" stroke="#b06000" stroke-width="1.8" />
+<text x="765.0" y="249" font-size="17" font-weight="600" fill="#111" text-anchor="middle">5 · Oral exam</text><text x="765.0" y="272" font-size="14" fill="#3c4043" text-anchor="middle">defend it</text>
+<rect x="460" y="216" width="170" height="76" rx="8" fill="#f1f3f4" stroke="#5f6368" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="545.0" y="249" font-size="17" font-weight="600" fill="#111" text-anchor="middle">6 · Reinforcement</text><text x="545.0" y="272" font-size="14" fill="#3c4043" text-anchor="middle">only weak topics</text>
+<rect x="240" y="216" width="170" height="76" rx="8" fill="#f1f3f4" stroke="#5f6368" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="325.0" y="249" font-size="17" font-weight="600" fill="#111" text-anchor="middle">7 · Next plan</text><text x="325.0" y="272" font-size="14" fill="#3c4043" text-anchor="middle">gaps go first</text>
+<rect x="20" y="222" width="22" height="16" rx="3" fill="#e6f4ea" stroke="#188038" stroke-width="1.5" />
+<text x="52" y="235" font-size="14" fill="#3c4043" text-anchor="start">Works today</text>
+<rect x="20" y="249" width="22" height="16" rx="3" fill="#fef7e0" stroke="#b06000" stroke-width="1.5" />
+<text x="52" y="262" font-size="14" fill="#3c4043" text-anchor="start">Works in part</text>
+<rect x="20" y="276" width="22" height="16" rx="3" fill="#f1f3f4" stroke="#5f6368" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="52" y="289" font-size="14" fill="#3c4043" text-anchor="start">Designed only</text>
+</svg>
