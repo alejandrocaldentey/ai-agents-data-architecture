@@ -1,6 +1,6 @@
 # ADR 0001: The teacher's memory lives in Postgres, not in the chat
 
-- **Status:** Proposed, pending signature by Alejandro Caldentey.
+- **Status:** Accepted, signed by Alejandro Caldentey on 18 Dec 2026.
 - **In use since:** August 2026. Written down on 17 December 2026.
 
 ## Context

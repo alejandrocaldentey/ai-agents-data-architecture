@@ -66,8 +66,8 @@ per question there is nothing to measure.
 
 | ADR | Decision | Status |
 |---|---|---|
-| [0001](agents/teacher/adr/0001-memory-in-postgres.md) | The teacher's memory lives in Postgres, not in the chat | Proposed |
-| [0002](agents/teacher/adr/0002-the-learner-approves-the-plan.md) | The agent proposes the plan and the learner approves it | Proposed |
+| [0001](agents/teacher/adr/0001-memory-in-postgres.md) | The teacher's memory lives in Postgres, not in the chat | Accepted (18 Dec 2026) |
+| [0002](agents/teacher/adr/0002-the-learner-approves-the-plan.md) | The agent proposes the plan and the learner approves it | Accepted (18 Dec 2026) |
 
 ## Try it (2 minutes)
 

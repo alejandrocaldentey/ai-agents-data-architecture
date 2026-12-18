@@ -1,6 +1,6 @@
 # ADR 0002: The agent proposes the plan and the learner approves it
 
-- **Status:** Proposed, pending signature by Alejandro Caldentey.
+- **Status:** Accepted, signed by Alejandro Caldentey on 18 Dec 2026.
 - **In use since:** November 2026. Written down on 17 December 2026.
 
 ## Context
